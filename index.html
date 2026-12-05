@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Compass - Định hướng nghề nghiệp</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS -->
+<link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+<!-- Leaflet JavaScript -->
+<script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+</head>
+
+
+<body>
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <header>
+        <div class="logo">Career Compass</div>
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#start">Khám phá nghề nghiệp</a>
+        </nav>
+    </header>
+    <!-- TRANG CHỦ -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="small-title">
+                    KHÁM PHÁ BẢN THÂN - KIẾN TẠO TƯƠNG LAI
+                </p>
+                <h1>
+                    Tìm đúng hướng đi,
+                    <span>Chọn đúng tương lai</span>
+                </h1>
+                <p class="description">
+                    Career Compass giúp học sinh THPT khám phá
+                    sở thích, tìm hiểu bản thân và lựa chọn
+                    ngành nghề phù hợp với định hướng tương lai.
+                </p>
+                <a href="#start" class="main-button">
+                    Bắt đầu khám phá
+                </a>
+            </div>
+        </section>
+        <!-- GIỚI THIỆU -->
+        <section class="about" id="about">
+            <h2>Khám phá tiềm năng của bạn</h2>
+            <p>
+                Mỗi người đều có những khả năng và sở thích
+                riêng. Hãy bắt đầu hành trình tìm kiếm
+                con đường phù hợp với chính mình.
+            </p>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>01. Khám phá bản thân</h3>
+                    <p>
+                        Tìm hiểu sở thích và xu hướng
+                        nghề nghiệp của bạn.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3>02. Định hướng nghề nghiệp</h3>
+                    <p>
+                        Nhận gợi ý những nghề nghiệp
+                        phù hợp với kết quả trắc nghiệm.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3>03. Tìm trường đại học</h3>
+                    <p>
+                        Khám phá các cơ sở đào tạo
+                        phù hợp với ngành nghề đã chọn.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- CHỌN KHU VỰC -->
+        <section class="start" id="start">
+            <h2>Bạn đang sinh sống ở đâu?</h2>
+            <p>
+                Hãy chọn khu vực để chúng tôi đề xuất
+                các trường đại học phù hợp.
+            </p>
+            <select id="region">
+                <option value="">-- Chọn tỉnh/thành phố --</option>
+                <option value="dongthap">Đồng Tháp</option>
+            </select>
+            <br>
+            <button class="main-button" onclick="batDau()">
+                Tiếp tục
+            </button>
+            <p id="message"></p>
+        </section>
+    </main>
+    <!-- KHU VỰC TRẮC NGHIỆM THỬ NGHIỆM -->
+
+<section class="quiz" id="quiz">
+    <h2>Trắc nghiệm khám phá nghề nghiệp</h2>
+
+    <p id="question-number">Câu hỏi 1/30</p>
+
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div class="question-box">
+        <h3 id="question-text"></h3>
+
+        <div id="answer-options">
+            <button class="answer-button" onclick="chonDapAn(1, this)">
+                1 - Hoàn toàn không thích
+            </button>
+            <button class="answer-button" onclick="chonDapAn(2, this)">
+                2 - Không thích
+            </button>
+            <button class="answer-button" onclick="chonDapAn(3, this)">
+                3 - Bình thường
+            </button>
+            <button class="answer-button" onclick="chonDapAn(4, this)">
+                4 - Thích
+            </button>
+            <button class="answer-button" onclick="chonDapAn(5, this)">
+                5 - Rất thích
+            </button>
+        </div>
+
+        <p id="quiz-message"></p>
+
+        <div class="quiz-navigation">
+            <button id="previous-button" onclick="cauTruocDo()">
+                Câu trước
+            </button>
+
+            <button class="start-button" onclick="cauTiepTheo()">
+                Câu tiếp theo
+            </button>
+        </div>
+    </div>
+    <div id="result-panel" style="display: none;">
+    <h2>Kết quả khám phá nghề nghiệp</h2>
+
+    <p>
+        Dưới đây là mức độ yêu thích tương đối của bạn
+        đối với 6 nhóm nghề nghiệp RIASEC.
+    </p>
+
+    <div id="result-list"></div>
+
+    <div id="top-career-group"></div>
+    <div id="career-recommendations"></div>
+    <div id="career-detail" style="display: none;">
+    <h2 id="detail-name"></h2>
+
+    <p id="detail-description"></p>
+
+    <h3>Kỹ năng cần có</h3>
+    <p id="detail-skills"></p>
+
+    <h3>Công việc thường làm</h3>
+    <p id="detail-jobs"></p>
+
+    <h3>Môi trường làm việc</h3>
+    <p id="detail-environment"></p>
+
+    <h3>Hướng phát triển</h3>
+    <p id="detail-development"></p>
+    <button onclick="hienThiTruongPhuHop()">
+    Xem trường đại học đào tạo
+</button>
+
+<div id="university-results" style="display: none;">
+
+    <h2>Các trường đại học phù hợp</h2>
+
+    <p>
+        Khám phá vị trí và thông tin các trường
+        có ngành đào tạo liên quan đến nghề bạn chọn.
+    </p>
+
+    <div class="university-layout">
+
+        <!-- Khu vực bản đồ -->
+        <div class="university-map-section">
+            <h3>Bản đồ trường đại học</h3>
+            <div id="university-map"></div>
+        </div>
+
+        <!-- Khu vực danh sách trường -->
+        <div class="university-list-section">
+            <h3>Danh sách trường</h3>
+            <div id="university-list"></div>
+            
+<div class="careerquest-entry">
+    <h3>CareerQuest – Khám phá nghề nghiệp</h3>
+    <p>
+        Sẵn sàng bước vào thế giới trải nghiệm nghề nghiệp?
+        Hãy thử sức với những thử thách thú vị!
+    </p>
+    <button onclick="moCareerQuest()">
+        Bắt đầu trải nghiệm
+    </button>
+</div>
+
+<div id="careerquest-game" style="display: none;">
+    <div class="game-screen">
+        
+
+
+
+        <h2>CAREERQUEST</h2>
+        <div class="game-controls">
+    <button id="sound-button"
+            onclick="batTatAmThanhCareerQuest()">
+        🔊 Âm thanh: Bật
+    </button>
+</div>
+
+        <p>Hành trình khám phá nghề nghiệp bắt đầu!</p>
+
+       <div class="game-layout">
+
+    <div class="game-main">
+        <div id="game-story"></div>
+        <div id="game-options"></div>
+    </div>
+
+    <div id="character-status">
+        <h3>HỒ SƠ NHÂN VẬT</h3>
+        <p id="character-level">Cấp độ: 1</p>
+        <p id="character-xp">XP: 0 / 100</p>
+        <div class="xp-container">
+            <div id="xp-bar"></div>
+        </div>
+        <h4>THUỘC TÍNH</h4>
+        <div id="character-stats"></div>
+        <p id="character-title">Danh hiệu: Chưa có</p>
+    </div>
+
+</div>
+
+
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+    <button onclick="dongChiTietNghe()">Quay lại danh sách nghề</button>
+</div>
+
+</div>
+</section>
+</section>
+
+
+</section>
+
+    <footer>
+        <p>© 2026 Career Compass | Dự án STEM học sinh</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

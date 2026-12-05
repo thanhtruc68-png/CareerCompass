@@ -1,0 +1,949 @@
+/* CÀI ĐẶT CHUNG */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8ff;
+    color: #26344d;
+    line-height: 1.6;
+}
+
+/* THANH ĐIỀU HƯỚNG */
+
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #3157a4;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #35445c;
+    font-weight: bold;
+}
+
+/* KHU VỰC TRANG CHỦ */
+
+.hero {
+    padding: 110px 10%;
+    background: linear-gradient(
+        135deg,
+        #eaf1ff,
+        #d9e8ff
+    );
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.small-title {
+    color: #3157a4;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: 46px;
+    line-height: 1.3;
+    margin: 20px 0;
+    color: #263b65;
+}
+
+h1 span {
+    color: #3976d5;
+    display: block;
+}
+
+.description {
+    font-size: 18px;
+    color: #52627c;
+    margin-bottom: 30px;
+}
+
+/* NÚT BẤM */
+
+.main-button {
+    display: inline-block;
+    background-color: #3157a4;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.main-button:hover {
+    background-color: #24427e;
+}
+
+/* GIỚI THIỆU */
+
+.about {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.about h2,
+.start h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #263b65;
+}
+
+.about > p {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #64748b;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.feature-card {
+    flex: 1;
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.feature-card h3 {
+    color: #3157a4;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #64748b;
+}
+
+/* CHỌN KHU VỰC */
+
+.start {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #eaf1ff;
+}
+
+.start p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+select {
+    width: 280px;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    margin-top: 15px;
+}
+
+/* CHÂN TRANG */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #263b65;
+    color: white;
+}
+
+/* TƯƠNG THÍCH ĐIỆN THOẠI */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+}
+/* NGÀY 3 - NÂNG CẤP GIAO DIỆN */
+
+/* Hiệu ứng thanh điều hướng */
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #3976d5;
+}
+
+/* Hiệu ứng các thẻ giới thiệu */
+.feature-card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 25px rgba(49, 87, 164, 0.15);
+}
+
+/* Hiệu ứng nút bấm */
+.main-button {
+    transition: all 0.3s ease;
+}
+
+.main-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 6px 15px rgba(49, 87, 164, 0.25);
+}
+
+/* Hiệu ứng ô chọn khu vực */
+select {
+    outline: none;
+    transition: border 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+select:focus {
+    border: 1px solid #3976d5;
+
+    box-shadow:
+        0 0 0 3px rgba(57, 118, 213, 0.15);
+}
+
+/* Làm rõ nút khi dùng bàn phím */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+    outline: 3px solid #f0ad4e;
+    outline-offset: 3px;
+}
+
+/* Tinh chỉnh giao diện điện thoại */
+@media (max-width: 700px) {
+
+    header {
+        padding: 18px 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .about {
+        padding: 55px 20px;
+    }
+
+    .about h2,
+    .start h2 {
+        font-size: 25px;
+    }
+
+    .feature-card {
+        padding: 25px 18px;
+    }
+
+    .start {
+        padding: 60px 15px;
+    }
+
+    select {
+        max-width: 100%;
+    }
+
+}
+/* NGÀY 4 - GIAO DIỆN TRẮC NGHIỆM */
+
+.quiz {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.quiz h2 {
+    font-size: 30px;
+    color: #263b65;
+    margin-bottom: 10px;
+}
+
+.quiz-description {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.question-box {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: #f5f8ff;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.question-number {
+    color: #3976d5;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.question-box h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+    color: #263b65;
+}
+
+.answers {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.answer-button {
+    padding: 15px;
+    background-color: white;
+    border: 1px solid #d5deed;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.answer-button:hover {
+    border-color: #3976d5;
+    background-color: #eaf1ff;
+}
+
+.answer-button.selected {
+    border: 2px solid #3976d5;
+    background-color: #eaf1ff;
+    color: #3157a4;
+    font-weight: bold;
+}
+
+#quiz-message {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+
+    .quiz {
+        padding: 55px 15px;
+    }
+
+    .question-box {
+        padding: 20px;
+    }
+
+    .question-box h3 {
+        font-size: 18px;
+    }
+
+}
+/* Thanh tiến trình trắc nghiệm */
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0 25px;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #3976d5;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+/* Hai nút điều hướng */
+.quiz-navigation {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+#previous-button {
+    padding: 12px 20px;
+    border: 1px solid #3976d5;
+    border-radius: 8px;
+    background-color: white;
+    color: #3976d5;
+    cursor: pointer;
+}
+
+#previous-button:hover {
+    background-color: #eaf1ff;
+}
+
+.quiz-navigation .start-button {
+    margin-top: 0;
+}
+#quiz-message {
+    white-space: pre-line;
+    line-height: 1.8;
+}
+/* Khu vực kết quả */
+#result-panel {
+    margin-top: 30px;
+}
+
+#result-panel > h2 {
+    color: #3157a4;
+    margin-bottom: 12px;
+}
+
+/* Từng nhóm kết quả */
+.result-item {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 18px 0;
+}
+
+/* Tên nhóm và điểm */
+.result-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+/* Nền thanh biểu đồ */
+.result-bar-background {
+    width: 100%;
+    height: 14px;
+    background-color: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Thanh điểm */
+.result-bar {
+    height: 100%;
+    background-color: #3976d5;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.result-item p {
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+/* Nhóm nổi bật */
+#top-career-group {
+    background-color: #eaf1ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+#top-career-group h2 {
+    color: #3157a4;
+}
+
+/* Giao diện điện thoại */
+@media (max-width: 700px) {
+    .result-item {
+        padding: 14px;
+    }
+
+    .result-heading {
+        flex-direction: column;
+    }
+}
+/* Danh sách nghề nghiệp gợi ý */
+#career-recommendations {
+    margin-top: 30px;
+}
+
+.career-card {
+    background-color: white;
+    border: 1px solid #dce4f0;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 15px 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.career-card h3 {
+    color: #3157a4;
+    margin-bottom: 10px;
+}
+
+.career-card p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+@media (max-width: 700px) {
+    .career-card {
+        padding: 14px;
+    }
+}
+#career-detail {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    border: 1px solid #dce4f0;
+}
+
+#career-detail h2 {
+    color: #3157a4;
+    margin-bottom: 15px;
+}
+
+#career-detail h3 {
+    color: #3157a4;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+#career-detail p {
+    line-height: 1.7;
+}
+
+#career-detail button,
+.career-card button {
+    background-color: #3157a4;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+#university-results {
+    margin-top: 25px;
+}
+
+.university-card {
+    background-color: #f7f9fd;
+    border: 1px solid #dce4f0;
+    border-radius: 10px;
+    padding: 18px;
+    margin: 15px 0;
+}
+
+.university-card h4 {
+    color: #3157a4;
+    margin-bottom: 10px;
+}
+
+.university-card p {
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.university-card a {
+    display: inline-block;
+    color: #3157a4;
+    margin-top: 8px;
+}
+/* Bố cục bản đồ và danh sách trường */
+.university-layout {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+/* Khu vực bản đồ */
+.university-map-section,
+.university-list-section {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #dddddd;
+}
+
+/* Khung bản đồ */
+#university-map {
+    width: 100%;
+    height: 420px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+/* Danh sách trường */
+.university-list-section {
+    max-height: 480px;
+    overflow-y: auto;
+}
+
+/* Hiển thị trên điện thoại */
+@media (max-width: 768px) {
+    .university-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #university-map {
+        height: 320px;
+    }
+
+    .university-list-section {
+        max-height: none;
+    }
+}
+
+/* ===== CAREERQUEST PIXEL ART ===== */
+
+.careerquest-entry {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    background: #17152d;
+    color: #ffffff;
+    border: 4px solid #8b78c9;
+    box-shadow: 6px 6px 0 #090817;
+    font-family: monospace;
+}
+
+.careerquest-entry h3 {
+    color: #f5d477;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+.careerquest-entry p {
+    line-height: 1.8;
+    color: #d8d2ed;
+}
+
+.careerquest-entry button {
+    padding: 13px 22px;
+    margin-top: 12px;
+    background: #e9bd62;
+    color: #21182c;
+    border: 3px solid #fff0b3;
+    font-weight: bold;
+    font-family: monospace;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 #74552b;
+}
+
+/* CAREERQUEST FULLSCREEN */
+
+#careerquest-game {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    background: #090817;
+}
+
+#careerquest-game .game-screen {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 100%;
+    padding: 25px;
+    margin: 0;
+    border: 0;
+    box-shadow: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#careerquest-game .game-screen h2 {
+    font-size: clamp(28px, 5vw, 48px);
+}
+
+#careerquest-game #game-story {
+    max-width: 850px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 30px auto;
+}
+
+#careerquest-game #game-options {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+#careerquest-game .game-screen > button {
+    align-self: center;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    #careerquest-game .game-screen {
+        padding: 18px;
+    }
+}
+
+
+
+.game-screen {
+    padding: 25px;
+    background: #17152d;
+    color: #ffffff;
+    border: 5px solid #8b78c9;
+    box-shadow: 7px 7px 0 #090817;
+    font-family: monospace;
+}
+
+.game-screen h2 {
+    text-align: center;
+    color: #f5d477;
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.game-screen > p {
+    text-align: center;
+    color: #b9a9e8;
+}
+
+#game-story {
+    margin: 25px 0;
+    padding: 20px;
+    min-height: 110px;
+    line-height: 1.9;
+    color: #ffffff;
+    background: #292448;
+    border: 3px solid #7162a6;
+}
+
+#game-options {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+#game-options button,
+.game-screen > button {
+    padding: 14px;
+    background: #39315f;
+    color: #ffffff;
+    border: 2px solid #a895df;
+    font-family: monospace;
+    line-height: 1.6;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#game-options button:hover,
+.game-screen > button:hover {
+    background: #66549c;
+    transform: translateY(-2px);
+}
+
+#game-options h3 {
+    color: #f5d477;
+}
+
+@media (max-width: 600px) {
+    .careerquest-entry {
+        padding: 18px;
+    }
+
+    .careerquest-entry h3 {
+        font-size: 19px;
+    }
+
+    .game-screen {
+        padding: 15px;
+    }
+
+    .game-screen h2 {
+        font-size: 23px;
+    }
+
+    #game-story {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+#character-status {
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #211d3b;
+    border: 3px solid #8b78c9;
+    color: white;
+    font-family: monospace;
+    box-shadow: 4px 4px 0 #090817;
+}
+
+#character-status h3 {
+    color: #f5d477;
+    letter-spacing: 2px;
+}
+
+#character-status h4 {
+    color: #b9a9e8;
+    margin-top: 22px;
+}
+
+.xp-container,
+.stat-bar {
+    width: 100%;
+    height: 10px;
+    background: #393452;
+    overflow: hidden;
+}
+
+#xp-bar {
+    width: 0%;
+    height: 100%;
+    background: #f5d477;
+    transition: width 0.3s;
+}
+
+.stat-item {
+    margin: 12px 0;
+}
+
+.stat-item p {
+    margin-bottom: 5px;
+    font-size: 13px;
+}
+
+.stat-bar > div {
+    height: 100%;
+    background: #9d86df;
+    transition: width 0.3s;
+}
+.game-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 15px;
+    align-items: start;
+}
+
+.game-main {
+    min-width: 0;
+}
+
+#character-status {
+    margin-bottom: 0;
+    padding: 12px;
+    position: sticky;
+    top: 10px;
+    max-height: 75vh;
+    overflow-y: auto;
+    font-size: 12px;
+}
+
+#character-status h3 {
+    font-size: 14px;
+}
+
+#character-status h4 {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+#character-status .stat-item {
+    margin: 8px 0;
+}
+
+#character-status .stat-item p {
+    font-size: 11px;
+    margin-bottom: 4px;
+}
+
+@media (max-width: 600px) {
+    .game-layout {
+        grid-template-columns: minmax(0, 1fr) 125px;
+        gap: 8px;
+    }
+
+    #character-status {
+        padding: 8px;
+        font-size: 10px;
+        max-height: 65vh;
+    }
+
+    #character-status h3 {
+        font-size: 11px;
+        letter-spacing: 0;
+    }
+
+    #character-status h4 {
+        font-size: 10px;
+    }
+
+    #character-status .stat-item p {
+        font-size: 9px;
+    }
+
+    #character-status .stat-bar,
+    #character-status .xp-container {
+        height: 6px;
+    }
+}
+
+
+
+
+
