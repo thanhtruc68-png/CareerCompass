@@ -926,10 +926,6 @@ const kichBanCareerQuest = [
         ]
     }
 ];
-
-
-
-
 function moCareerQuest() {
     khoiTaoAmThanhCareerQuest();
 amThanhBatDauGame();
@@ -993,6 +989,33 @@ function hienThiKetQuaCareerQuest() {
     document.getElementById("game-options").innerHTML = noiDung;
 }
 
+
+function hienThiManCareerQuest() {
+    const manChoi = kichBanCareerQuest[buocCareerQuest];
+
+    if (!manChoi) {
+        hienThiKetQuaCareerQuest();
+        return;
+    }
+
+    // Hiển thị nội dung tình huống
+    document.getElementById("game-story").textContent =
+        "TÌNH HUỐNG " + (buocCareerQuest + 1) + "/8\n\n" +
+        manChoi.cauChuyen;
+
+    // Hiển thị hai lựa chọn
+    let noiDung = "";
+
+    manChoi.luaChon.forEach((luaChon, index) => {
+        noiDung += `
+            <button onclick="chonLuaChonCareerQuest(${index})">
+                ${luaChon.noiDung}
+            </button>
+        `;
+    });
+
+    document.getElementById("game-options").innerHTML = noiDung;
+}
 
 function chonLuaChonCareerQuest(luaChonIndex) {
     const manChoi = kichBanCareerQuest[buocCareerQuest];
