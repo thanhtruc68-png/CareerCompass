@@ -110,69 +110,124 @@ const thongTinRIASEC = {
 };
 const danhSachNgheNghiep = [
     {
-    ten: "Lập trình viên",
-    maRIASEC: "ICR",
-    moTa: "Phát triển phần mềm, ứng dụng và hệ thống máy tính.",
-    kyNang: "Tư duy logic, giải quyết vấn đề, khả năng tự học và kiến thức lập trình.",
-    congViec: "Viết mã nguồn, xây dựng website và ứng dụng, kiểm thử phần mềm và sửa lỗi.",
-    moiTruong: "Công ty công nghệ, doanh nghiệp, tổ chức hoặc làm việc tự do.",
-    huongPhatTrien: "Lập trình web, lập trình ứng dụng di động, phát triển phần mềm hoặc trí tuệ nhân tạo."
-},
-
-{
-    ten: "Chuyên viên phân tích dữ liệu",
-    maRIASEC: "IC",
-    moTa: "Thu thập, xử lý và phân tích dữ liệu để tìm ra thông tin hữu ích, hỗ trợ việc ra quyết định.",
-    kyNang: "Tư duy phân tích, toán học cơ bản, thống kê, sự cẩn thận và khả năng sử dụng công cụ xử lý dữ liệu.",
-    congViec: "Thu thập dữ liệu, làm sạch dữ liệu, phân tích số liệu, tạo biểu đồ và lập báo cáo.",
-    moiTruong: "Doanh nghiệp, ngân hàng, công ty công nghệ, tổ chức nghiên cứu và các cơ quan khác.",
-    huongPhatTrien: "Chuyên viên phân tích dữ liệu, chuyên viên phân tích kinh doanh hoặc chuyên gia khoa học dữ liệu."
-},
-
-{
-    ten: "Kỹ sư phần mềm",
-    maRIASEC: "IRC",
-    moTa: "Thiết kế, xây dựng, kiểm thử và bảo trì các hệ thống phần mềm.",
-    kyNang: "Tư duy logic, lập trình, thiết kế hệ thống, làm việc nhóm và giải quyết vấn đề.",
-    congViec: "Phân tích yêu cầu, thiết kế phần mềm, viết mã, kiểm thử và cải tiến sản phẩm.",
-    moiTruong: "Công ty phần mềm, doanh nghiệp công nghệ, ngân hàng và các tổ chức có bộ phận công nghệ thông tin.",
-    huongPhatTrien: "Kỹ sư phần mềm cấp cao, kiến trúc sư phần mềm, trưởng nhóm kỹ thuật hoặc quản lý dự án công nghệ."
-},
-
+        ten: "Lập trình viên",
+        maRIASEC: "ICR",
+        moTa: "Phát triển phần mềm, website, ứng dụng và các hệ thống máy tính nhằm giải quyết nhu cầu trong học tập, công việc và đời sống.",
+        congViec: "Viết mã nguồn, xây dựng website và ứng dụng, kiểm thử phần mềm, sửa lỗi và cập nhật tính năng.",
+        kyNang: "Tư duy logic, giải quyết vấn đề, khả năng tự học, tính kiên trì và kỹ năng lập trình.",
+        kienThuc: "Tin học, thuật toán, cấu trúc dữ liệu, cơ sở dữ liệu, ngôn ngữ lập trình và phát triển phần mềm.",
+        moiTruong: "Công ty công nghệ, doanh nghiệp, ngân hàng, cơ quan nhà nước hoặc làm việc tự do.",
+        huongPhatTrien: "Lập trình web, lập trình ứng dụng di động, phát triển phần mềm, trí tuệ nhân tạo hoặc phát triển trò chơi.",
+        thachThuc: "Công nghệ thay đổi nhanh, thường xuyên phải cập nhật kiến thức và xử lý lỗi phức tạp.",
+        coHoi: "Có thể làm việc trong nhiều lĩnh vực vì phần mềm và hệ thống số được sử dụng rộng rãi."
+    },
+    {
+        ten: "Chuyên viên phân tích dữ liệu",
+        maRIASEC: "IC",
+        moTa: "Thu thập, xử lý và phân tích dữ liệu để tìm ra thông tin hữu ích, hỗ trợ tổ chức và doanh nghiệp đưa ra quyết định.",
+        congViec: "Thu thập dữ liệu, làm sạch dữ liệu, phân tích số liệu, xây dựng biểu đồ, lập báo cáo và trình bày kết quả.",
+        kyNang: "Tư duy phân tích, toán học, thống kê, sự cẩn thận, khả năng giải thích số liệu và sử dụng công cụ dữ liệu.",
+        kienThuc: "Toán học, xác suất thống kê, cơ sở dữ liệu, Excel, SQL, trực quan hóa dữ liệu và kiến thức cơ bản về lập trình.",
+        moiTruong: "Doanh nghiệp, ngân hàng, công ty công nghệ, tổ chức nghiên cứu, cơ quan quản lý và các đơn vị kinh doanh.",
+        huongPhatTrien: "Chuyên viên phân tích dữ liệu, phân tích kinh doanh, kỹ sư dữ liệu hoặc chuyên gia khoa học dữ liệu.",
+        thachThuc: "Dữ liệu có thể thiếu, sai lệch hoặc rất lớn; cần kiểm tra kỹ để tránh đưa ra kết luận không chính xác.",
+        coHoi: "Nhu cầu phân tích dữ liệu xuất hiện trong nhiều lĩnh vực như tài chính, giáo dục, thương mại và công nghệ."
+    },
+    {
+        ten: "Kỹ sư phần mềm",
+        maRIASEC: "IRC",
+        moTa: "Áp dụng các nguyên tắc kỹ thuật để phân tích, thiết kế, xây dựng, kiểm thử và bảo trì những hệ thống phần mềm.",
+        congViec: "Phân tích yêu cầu, thiết kế hệ thống, viết mã, kiểm thử, phối hợp với nhóm phát triển và cải tiến sản phẩm.",
+        kyNang: "Tư duy logic, lập trình, thiết kế hệ thống, giải quyết vấn đề, giao tiếp và làm việc nhóm.",
+        kienThuc: "Khoa học máy tính, thuật toán, cấu trúc dữ liệu, kiến trúc phần mềm, cơ sở dữ liệu và quy trình phát triển phần mềm.",
+        moiTruong: "Công ty phần mềm, doanh nghiệp công nghệ, ngân hàng, tổ chức tài chính và các đơn vị có bộ phận công nghệ thông tin.",
+        huongPhatTrien: "Kỹ sư phần mềm cấp cao, kiến trúc sư phần mềm, trưởng nhóm kỹ thuật hoặc quản lý dự án công nghệ.",
+        thachThuc: "Dự án có thể phức tạp, yêu cầu thay đổi và cần phối hợp nhiều thành viên để đảm bảo chất lượng sản phẩm.",
+        coHoi: "Có thể tham gia phát triển phần mềm, hệ thống doanh nghiệp, ứng dụng di động, nền tảng trực tuyến và sản phẩm công nghệ."
+    },
     {
         ten: "Kỹ sư cơ khí",
         maRIASEC: "RIE",
-        moTa: "Thiết kế, chế tạo và cải tiến máy móc."
+        moTa: "Nghiên cứu, thiết kế, chế tạo, vận hành và cải tiến máy móc, thiết bị तथा hệ thống cơ khí phục vụ sản xuất và đời sống.",
+        congViec: "Thiết kế bản vẽ kỹ thuật, lựa chọn vật liệu, hỗ trợ chế tạo, kiểm tra thiết bị, bảo trì máy móc và cải tiến quy trình sản xuất.",
+        kyNang: "Tư duy kỹ thuật, khả năng tính toán, đọc bản vẽ, giải quyết vấn đề, sự cẩn thận và làm việc nhóm.",
+        kienThuc: "Toán, vật lý, cơ học, sức bền vật liệu, nguyên lý máy, công nghệ chế tạo và phần mềm thiết kế kỹ thuật.",
+        moiTruong: "Nhà máy, xưởng sản xuất, doanh nghiệp chế tạo máy, công ty kỹ thuật, trung tâm nghiên cứu và phòng thiết kế.",
+        huongPhatTrien: "Thiết kế máy, kỹ thuật sản xuất, tự động hóa, cơ điện tử, bảo trì công nghiệp hoặc quản lý kỹ thuật.",
+        thachThuc: "Cần độ chính xác cao, thường xuyên cập nhật công nghệ và tuân thủ nghiêm ngặt các yêu cầu kỹ thuật, an toàn.",
+        coHoi: "Có thể làm việc trong các ngành chế tạo máy, ô tô, sản xuất công nghiệp, năng lượng và tự động hóa."
     },
     {
         ten: "Nhà thiết kế đồ họa",
         maRIASEC: "AIE",
-        moTa: "Sáng tạo hình ảnh, bố cục và sản phẩm truyền thông."
+        moTa: "Sử dụng hình ảnh, màu sắc, kiểu chữ và bố cục để truyền tải thông điệp, tạo ra sản phẩm truyền thông trực quan.",
+        congViec: "Thiết kế poster, logo, bộ nhận diện thương hiệu, ấn phẩm quảng cáo, hình ảnh mạng xã hội và tài liệu truyền thông.",
+        kyNang: "Tư duy sáng tạo, cảm nhận hình ảnh, phối màu, sắp xếp bố cục, giao tiếp và tiếp nhận góp ý.",
+        kienThuc: "Mỹ thuật cơ bản, nguyên lý thiết kế, màu sắc, kiểu chữ, bố cục, truyền thông thị giác và phần mềm thiết kế.",
+        moiTruong: "Công ty truyền thông, studio thiết kế, doanh nghiệp quảng cáo, bộ phận marketing hoặc làm việc tự do.",
+        huongPhatTrien: "Thiết kế thương hiệu, thiết kế giao diện, minh họa, thiết kế chuyển động hoặc giám đốc sáng tạo.",
+        thachThuc: "Cần liên tục sáng tạo, đáp ứng yêu cầu khách hàng, điều chỉnh sản phẩm và theo kịp xu hướng thiết kế.",
+        coHoi: "Có thể làm việc trong quảng cáo, truyền thông, xuất bản, thương mại điện tử, giải trí và thiết kế sản phẩm số."
     },
     {
         ten: "Giáo viên",
         maRIASEC: "SAI",
-        moTa: "Giảng dạy, hướng dẫn và hỗ trợ học sinh."
+        moTa: "Tổ chức hoạt động dạy học, truyền đạt kiến thức và hỗ trợ học sinh phát triển năng lực, phẩm chất.",
+        congViec: "Soạn giáo án, giảng dạy, thiết kế hoạt động học tập, kiểm tra đánh giá, theo dõi tiến bộ và trao đổi với phụ huynh.",
+        kyNang: "Giao tiếp, thuyết trình, truyền đạt kiến thức, kiên nhẫn, tổ chức lớp học và xử lý tình huống sư phạm.",
+        kienThuc: "Kiến thức chuyên môn của môn học, tâm lý học giáo dục, phương pháp giảng dạy và công nghệ giáo dục.",
+        moiTruong: "Trường học, trung tâm giáo dục, cơ sở đào tạo hoặc các tổ chức giáo dục trực tuyến.",
+        huongPhatTrien: "Giáo viên chủ nhiệm, giáo viên cốt cán, tổ trưởng chuyên môn, chuyên viên giáo dục hoặc cán bộ quản lý.",
+        thachThuc: "Cần chuẩn bị bài giảng thường xuyên, thích nghi với sự khác biệt của học sinh và cập nhật phương pháp giáo dục.",
+        coHoi: "Có thể giảng dạy ở các cấp học hoặc tham gia xây dựng chương trình, học liệu và hoạt động giáo dục."
     },
     {
         ten: "Chuyên viên marketing",
         maRIASEC: "EAS",
-        moTa: "Xây dựng chiến lược quảng bá và phát triển thương hiệu."
+        moTa: "Nghiên cứu thị trường, xây dựng chiến lược truyền thông và triển khai hoạt động quảng bá sản phẩm, dịch vụ, thương hiệu.",
+        congViec: "Nghiên cứu khách hàng, lập kế hoạch quảng cáo, sáng tạo nội dung, quản lý kênh truyền thông và đánh giá hiệu quả chiến dịch.",
+        kyNang: "Sáng tạo, giao tiếp, thuyết phục, phân tích thị trường, lập kế hoạch và làm việc nhóm.",
+        kienThuc: "Marketing căn bản, hành vi người tiêu dùng, nghiên cứu thị trường, truyền thông, thương hiệu và marketing số.",
+        moiTruong: "Doanh nghiệp, công ty quảng cáo, công ty truyền thông, tổ chức thương mại và bộ phận phát triển thương hiệu.",
+        huongPhatTrien: "Marketing số, quản lý thương hiệu, nghiên cứu thị trường, truyền thông, quản lý chiến dịch hoặc giám đốc marketing.",
+        thachThuc: "Xu hướng và nhu cầu khách hàng thay đổi liên tục; hiệu quả chiến dịch cần được theo dõi và đánh giá bằng dữ liệu.",
+        coHoi: "Có thể làm việc trong hầu hết lĩnh vực kinh doanh, từ bán lẻ, giáo dục đến công nghệ và dịch vụ."
     },
     {
         ten: "Kế toán",
         maRIASEC: "CIE",
-        moTa: "Quản lý sổ sách, chứng từ và thông tin tài chính."
+        moTa: "Ghi nhận, kiểm tra, tổng hợp và cung cấp thông tin về các hoạt động tài chính của tổ chức, doanh nghiệp.",
+        congViec: "Kiểm tra chứng từ, ghi sổ kế toán, lập báo cáo tài chính, theo dõi thu chi và hỗ trợ công tác quyết toán.",
+        kyNang: "Tính toán, tư duy logic, cẩn thận, trung thực, quản lý thời gian và sử dụng phần mềm kế toán.",
+        kienThuc: "Nguyên lý kế toán, kế toán tài chính, kế toán quản trị, thuế, kiểm toán và pháp luật liên quan.",
+        moiTruong: "Doanh nghiệp, ngân hàng, công ty dịch vụ kế toán, cơ quan nhà nước và tổ chức phi lợi nhuận.",
+        huongPhatTrien: "Kế toán tổng hợp, kế toán trưởng, kiểm toán viên, chuyên viên thuế hoặc chuyên viên phân tích tài chính.",
+        thachThuc: "Công việc đòi hỏi độ chính xác cao, tuân thủ quy định và thường có áp lực vào các kỳ báo cáo, quyết toán.",
+        coHoi: "Hầu hết tổ chức và doanh nghiệp đều cần công tác kế toán, tạo ra nhiều vị trí việc làm ở các quy mô khác nhau."
     },
     {
         ten: "Chuyên viên nhân sự",
         maRIASEC: "SEI",
-        moTa: "Hỗ trợ tuyển dụng, đào tạo và quản lý nhân lực."
+        moTa: "Thực hiện các hoạt động tuyển dụng, đào tạo, phát triển và hỗ trợ quản lý nguồn nhân lực trong tổ chức.",
+        congViec: "Đăng tin tuyển dụng, sàng lọc hồ sơ, hỗ trợ phỏng vấn, quản lý hồ sơ nhân viên, tổ chức đào tạo và thực hiện chính sách nhân sự.",
+        kyNang: "Giao tiếp, lắng nghe, tổ chức công việc, giải quyết vấn đề, bảo mật thông tin và xử lý tình huống.",
+        kienThuc: "Quản trị nhân lực, tâm lý học lao động, luật lao động, tuyển dụng, đào tạo và quản lý tiền lương.",
+        moiTruong: "Doanh nghiệp, cơ quan nhà nước, tổ chức giáo dục, công ty dịch vụ nhân sự và tổ chức phi lợi nhuận.",
+        huongPhatTrien: "Chuyên viên tuyển dụng, chuyên viên đào tạo, chuyên viên tiền lương, quản lý nhân sự hoặc giám đốc nhân sự.",
+        thachThuc: "Cần cân bằng nhu cầu của người lao động và tổ chức, xử lý thông tin nhạy cảm và giải quyết các tình huống nhân sự.",
+        coHoi: "Có thể làm việc tại nhiều loại hình tổ chức vì hoạt động quản lý con người là nhu cầu phổ biến."
     },
     {
         ten: "Nhà nghiên cứu khoa học",
         maRIASEC: "IRA",
-        moTa: "Nghiên cứu, thực hiện thí nghiệm và giải quyết vấn đề khoa học."
+        moTa: "Đặt câu hỏi, xây dựng giả thuyết, tiến hành nghiên cứu và phân tích kết quả nhằm tạo ra tri thức hoặc giải pháp mới.",
+        congViec: "Tìm hiểu tài liệu, thiết kế nghiên cứu, thực hiện thí nghiệm hoặc khảo sát, phân tích kết quả và trình bày công bố khoa học.",
+        kyNang: "Tư duy phản biện, quan sát, phân tích, tính kiên trì, phương pháp nghiên cứu và kỹ năng viết báo cáo.",
+        kienThuc: "Kiến thức chuyên sâu trong lĩnh vực nghiên cứu, phương pháp khoa học, thống kê, xử lý dữ liệu và đạo đức nghiên cứu.",
+        moiTruong: "Trường đại học, viện nghiên cứu, phòng thí nghiệm, trung tâm khoa học và bộ phận nghiên cứu phát triển của doanh nghiệp.",
+        huongPhatTrien: "Trợ lý nghiên cứu, nghiên cứu viên, chuyên gia nghiên cứu, giảng viên hoặc trưởng nhóm nghiên cứu.",
+        thachThuc: "Nghiên cứu thường cần nhiều thời gian, kết quả không phải lúc nào cũng như dự đoán và đòi hỏi tính chính xác cao.",
+        coHoi: "Có thể tham gia các lĩnh vực khoa học tự nhiên, kỹ thuật, công nghệ, xã hội, giáo dục và y sinh."
     }
 ];
 
@@ -581,7 +636,8 @@ linkTuyenSinh: "https://tuyensinh.dthu.edu.vn"
         nghePhuHop: [
             "Lập trình viên",
             "Chuyên viên phân tích dữ liệu",
-            "Kỹ sư phần mềm"
+            "Kỹ sư phần mềm",
+            "Nhà nghiên cứu khoa học"
         ],
         website: "https://www.ctu.edu.vn",
         namTuyenSinh: 2026,
@@ -630,7 +686,114 @@ diemSan: "Với phương thức thi THPT, các ngành khác có ngưỡng đầu
 
 linkTuyenSinh: "https://tgu.edu.vn/topics/?0.497.0.0"
 
-    }
+    },
+   {
+    ten: "Đại học Tôn Đức Thắng",
+    diaChi: "19 Nguyễn Hữu Thọ, phường Tân Hưng, TP. Hồ Chí Minh",
+    gioiThieu: "Trường đại học đa ngành với các chương trình đào tạo về kỹ thuật, kinh tế, quản trị, thiết kế và khoa học.",
+    viDo: 10.731909,
+    kinhDo: 106.698476,
+    nganh: [
+        "Thiết kế đồ họa",
+        "Marketing",
+        "Kế toán",
+        "Quản trị nhân lực",
+        "Công nghệ sinh học",
+        "Toán ứng dụng",
+        "Thống kê"
+    ],
+    nghePhuHop: [
+        "Nhà thiết kế đồ họa",
+        "Chuyên viên marketing",
+        "Kế toán",
+        "Chuyên viên nhân sự",
+        "Nhà nghiên cứu khoa học"
+    ],
+    website: "https://tdtu.edu.vn",
+    namTuyenSinh: 2026,
+    phuongThucXetTuyen: [
+        "Tra cứu phương thức xét tuyển theo đề án tuyển sinh chính thức năm 2026"
+    ],
+    diemSan: "Tra cứu ngưỡng đầu vào theo từng ngành và phương thức tại trang tuyển sinh chính thức.",
+    linkTuyenSinh: "https://admission.tdtu.edu.vn"
+},
+{
+    ten: "Đại học Công nghệ Kỹ thuật Vĩnh Long",
+    diaChi: "73 Nguyễn Huệ, phường Long Châu, tỉnh Vĩnh Long",
+    gioiThieu: "Trường đại học công lập định hướng đào tạo công nghệ, kỹ thuật, ứng dụng và nghiên cứu.",
+    viDo: 10.250069,
+    kinhDo: 105.962169,
+    nganh: [
+        "Công nghệ kỹ thuật cơ khí",
+        "Cơ điện tử",
+        "Công nghệ kỹ thuật ô tô"
+    ],
+    nghePhuHop: [
+        "Kỹ sư cơ khí"
+    ],
+    website: "https://vlute.edu.vn",
+    namTuyenSinh: 2026,
+    phuongThucXetTuyen: [
+        "Tra cứu phương thức xét tuyển theo đề án tuyển sinh chính thức năm 2026"
+    ],
+    diemSan: "Tra cứu ngưỡng đầu vào theo từng ngành và phương thức tại trang tuyển sinh chính thức.",
+    linkTuyenSinh: "https://vlute.edu.vn"
+},
+{
+    ten: "Đại học Công Thương TP.HCM",
+    diaChi: "140 Lê Trọng Tấn, phường Tây Thạnh, TP. Hồ Chí Minh",
+    gioiThieu: "Trường đại học đào tạo đa ngành, trong đó có các lĩnh vực kỹ thuật, cơ khí, kinh tế và quản trị.",
+    viDo: 10.80692,
+    kinhDo: 106.62868,
+    nganh: [
+        "Kỹ thuật cơ khí",
+        "Công nghệ chế tạo máy",
+        "Kỹ thuật cơ điện tử",
+        "Kế toán",
+        "Marketing"
+    ],
+    nghePhuHop: [
+        "Kỹ sư cơ khí",
+        "Kế toán",
+        "Chuyên viên marketing"
+    ],
+    website: "https://huit.edu.vn",
+    namTuyenSinh: 2026,
+    phuongThucXetTuyen: [
+        "Tra cứu phương thức xét tuyển theo đề án tuyển sinh chính thức năm 2026"
+    ],
+    diemSan: "Tra cứu ngưỡng đầu vào theo từng ngành và phương thức tại trang tuyển sinh chính thức.",
+    linkTuyenSinh: "https://ts.huit.edu.vn"
+},
+{
+    ten: "Đại học FPT - Campus Cần Thơ",
+    diaChi: "600 Nguyễn Văn Cừ nối dài, phường An Bình, TP. Cần Thơ",
+    gioiThieu: "Cơ sở đào tạo của Đại học FPT tại Cần Thơ, tập trung vào công nghệ, kinh doanh và truyền thông.",
+    viDo: 10.01378,
+    kinhDo: 105.732,
+    nganh: [
+        "Công nghệ thông tin",
+        "Kỹ thuật phần mềm",
+        "Khoa học dữ liệu ứng dụng",
+        "Thiết kế đồ họa và nghệ thuật số",
+        "Marketing",
+        "Trí tuệ nhân tạo"
+    ],
+    nghePhuHop: [
+        "Lập trình viên",
+        "Chuyên viên phân tích dữ liệu",
+        "Kỹ sư phần mềm",
+        "Nhà thiết kế đồ họa",
+        "Chuyên viên marketing"
+    ],
+    website: "https://cantho.fpt.edu.vn",
+    namTuyenSinh: 2026,
+    phuongThucXetTuyen: [
+        "Tra cứu phương thức xét tuyển theo quy chế tuyển sinh chính thức năm 2026"
+    ],
+    diemSan: "Tra cứu điều kiện tuyển sinh và ngưỡng đầu vào theo quy chế chính thức năm 2026.",
+    linkTuyenSinh: "https://cantho.fpt.edu.vn/tuyen-sinh/"
+} 
 ];
 
 
@@ -928,66 +1091,139 @@ const kichBanCareerQuest = [
 ];
 function moCareerQuest() {
     khoiTaoAmThanhCareerQuest();
-amThanhBatDauGame();
+    amThanhBatDauGame();
 
+    // Đặt lại điểm và tiến trình
     diemCareerQuest = 0;
     buocCareerQuest = 0;
 
+    // Đặt lại hồ sơ nhân vật
+    nhanVatCareerQuest = {
+        ten: "Thực tập sinh",
+        capDo: 1,
+        xp: 0,
+        xpCanDeLenCap: 100,
+        thuocTinh: {
+            logic: 20,
+            sangTao: 20,
+            giaoTiep: 20,
+            kyLuat: 20,
+            thichNghi: 20
+        },
+        danhHieu: []
+    };
+
+    // Mở giao diện trò chơi
     document.querySelector(".careerquest-entry").style.display = "none";
     document.getElementById("careerquest-game").style.display = "block";
 
     hienThiManCareerQuest();
     capNhatGiaoDienNhanVat();
-
 }
+
 
 function hienThiKetQuaCareerQuest() {
     amThanhHoanThanh();
 
-    document.getElementById("game-story").textContent =
-        "Chúc mừng! Bạn đã hoàn thành hành trình thực tập tại công ty công nghệ!";
+    const nhanVat = nhanVatCareerQuest;
 
-    let tongThuocTinh = nhanVatCareerQuest.thuocTinh;
+    // Xác định danh hiệu theo thuộc tính cao nhất
+    const tenDanhHieu = {
+        logic: "Nhà phân tích tài ba",
+        sangTao: "Người kiến tạo ý tưởng",
+        giaoTiep: "Bậc thầy kết nối",
+        kyLuat: "Người thực thi xuất sắc",
+        thichNghi: "Nhà thích nghi linh hoạt"
+    };
 
-    let danhGia = "";
+    let diemCaoNhat = Math.max(
+        ...Object.values(nhanVat.thuocTinh)
+    );
 
-    if (diemCareerQuest >= 8) {
-        danhGia = "Bạn đã thể hiện tinh thần học hỏi và khả năng xử lý công việc rất tốt!";
+    nhanVat.danhHieu = Object.keys(nhanVat.thuocTinh)
+        .filter(ma => nhanVat.thuocTinh[ma] === diemCaoNhat)
+        .map(ma => tenDanhHieu[ma]);
+
+    // Tìm thuộc tính nổi bật và thuộc tính cần phát triển
+    const danhSachThuocTinh = Object.entries(nhanVat.thuocTinh)
+        .sort((a, b) => b[1] - a[1]);
+
+    const tenThuocTinh = {
+        logic: "Logic",
+        sangTao: "Sáng tạo",
+        giaoTiep: "Giao tiếp",
+        kyLuat: "Kỷ luật",
+        thichNghi: "Thích nghi"
+    };
+
+    const noiBat = danhSachThuocTinh[0];
+    const canPhatTrien = danhSachThuocTinh[danhSachThuocTinh.length - 1];
+
+    let nhanXet = "";
+
+    if (diemCaoNhat === 20) {
+        nhanXet = "Bạn đã hoàn thành hành trình đầu tiên. Hãy tiếp tục thử sức với nhiều lựa chọn khác để khám phá thêm thế mạnh của mình!";
     } else {
-        danhGia = "Bạn đã hoàn thành hành trình đầu tiên. Hãy tiếp tục rèn luyện các kỹ năng của mình!";
+        nhanXet = "Thế mạnh nổi bật của bạn là " +
+            tenThuocTinh[noiBat[0]] +
+            ". Bạn có thể tiếp tục phát huy thế mạnh này trong học tập và công việc.";
+
+        if (noiBat[1] > canPhatTrien[1]) {
+            nhanXet += " Bạn cũng có thể rèn luyện thêm kỹ năng " +
+                tenThuocTinh[canPhatTrien[0]] + ".";
+        }
     }
+
+    // Nội dung tổng kết
+    document.getElementById("game-story").textContent =
+        "CHÚC MỪNG! Bạn đã hoàn thành hành trình CareerQuest với đủ 8 tình huống!";
 
     let noiDung = `
         <h3>🏆 TỔNG KẾT HÀNH TRÌNH</h3>
 
-        <p>Cấp độ đạt được: ${nhanVatCareerQuest.capDo}</p>
+        <p><strong>Tiến độ:</strong> 8/8 tình huống hoàn thành</p>
 
-        <p>Kinh nghiệm hiện tại:
-        ${nhanVatCareerQuest.xp} /
-        ${nhanVatCareerQuest.xpCanDeLenCap} XP</p>
+        <p><strong>Cấp độ đạt được:</strong> ${nhanVat.capDo}</p>
 
-        <p>Tổng điểm lựa chọn: ${diemCareerQuest}/8</p>
+        <p><strong>XP hiện tại:</strong> ${nhanVat.xp} / ${nhanVat.xpCanDeLenCap}</p>
 
-        <h4>Đánh giá nhân vật</h4>
-        <p>${danhGia}</p>
+        <h3>⭐ DANH HIỆU CỦA BẠN</h3>
+        <p>${nhanVat.danhHieu.join(" + ")}</p>
 
-        <h4>Thuộc tính hiện tại</h4>
+        <h3>📊 HỒ SƠ NĂNG LỰC</h3>
     `;
 
-    for (let ma in tongThuocTinh) {
-        noiDung += `
-            <p>${ma}: ${tongThuocTinh[ma]}/100</p>
-        `;
-    }
+   for (let ma in nhanVat.thuocTinh) {
+    let diem = nhanVat.thuocTinh[ma];
 
     noiDung += `
-        <button onclick="moCareerQuest()">
-            Chơi lại
-        </button>
+        <div class="result-stat">
+            <div class="result-stat-info">
+                <span>${tenThuocTinh[ma]}</span>
+                <strong>${diem}/100</strong>
+            </div>
+
+            <div class="result-stat-bar">
+                <div style="width: ${diem}%"></div>
+            </div>
+        </div>
+    `;
+}
+
+
+    noiDung += `
+        <h3>💡 NHẬN XÉT</h3>
+        <p>${nhanXet}</p>
+
+        <button onclick="moCareerQuest()">Chơi lại</button>
     `;
 
     document.getElementById("game-options").innerHTML = noiDung;
+
+    // Cập nhật danh hiệu trên hồ sơ nhân vật
+    capNhatGiaoDienNhanVat();
 }
+
 
 
 function hienThiManCareerQuest() {
@@ -1045,29 +1281,6 @@ function chonLuaChonCareerQuest(luaChonIndex) {
     }
 }
 
-function hienThiKetQuaCareerQuest() {
-    amThanhHoanThanh();
-
-    document.getElementById("game-story").textContent =
-        "Bạn đã hoàn thành nhiệm vụ đầu tiên tại công ty công nghệ!";
-
-    let ketQua = "";
-
-    if (diemCareerQuest === 3) {
-        ketQua = "Xuất sắc! Bạn có tư duy tìm hiểu vấn đề, kiểm tra cẩn thận và biết phối hợp với đồng đội.";
-    } else if (diemCareerQuest === 2) {
-        ketQua = "Khá tốt! Bạn đã có một số cách xử lý hợp lý. Hãy tiếp tục rèn luyện kỹ năng giải quyết vấn đề.";
-    } else {
-        ketQua = "Đây là trải nghiệm đầu tiên! Hãy học cách phân tích vấn đề, kiểm tra và hợp tác trước khi đưa ra quyết định.";
-    }
-
-    document.getElementById("game-options").innerHTML = `
-        <h3>Kết quả nhiệm vụ</h3>
-        <p>Điểm của bạn: ${diemCareerQuest}/3</p>
-        <p>${ketQua}</p>
-        <button onclick="moCareerQuest()">Chơi lại</button>
-    `;
-}
 
 function thoatCareerQuest() {
     document.getElementById("careerquest-game").style.display = "none";
@@ -1264,6 +1477,10 @@ function amThanhHoanThanh() {
     phatHieuUngAmThanh(523, 0.2);
     setTimeout(() => phatHieuUngAmThanh(659, 0.2), 180);
     setTimeout(() => phatHieuUngAmThanh(784, 0.35), 360);
+}
+function thoatCareerQuest() {
+    document.getElementById("careerquest-game").style.display = "none";
+    document.querySelector(".careerquest-entry").style.display = "block";
 }
 
 
